@@ -1,0 +1,55 @@
+.tooltip {
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.tooltip__container {
+  position: relative;
+}
+
+.tooltip__anchor {
+  border-radius: 10px;
+  border: 2px solid #000;
+  padding: 15px 35px;
+  background-color: #dc77e2;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  transition: all 0.25s ease;
+}
+.tooltip__anchor:hover {
+  background-color: #611964;
+  color: #fff;
+}
+.tooltip__anchor:focus,
+.tooltip__anchor:focus-visible {
+  outline: none;
+  border: 2px solid #fff;
+}
+
+.tooltip__tooltip,
+.tooltip__tooltip::after {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+}
+
+.tooltip__tooltip {
+  bottom: calc(100% + 14px);
+  border-radius: 25px;
+  padding: 10px 20px;
+  width: max-content;
+  text-align: center;
+  background-color: #fff;
+}
+.tooltip__tooltip.tooltip__tooltip--hidden {
+  visibility: hidden;
+}
+.tooltip__tooltip::after {
+  content: '';
+  bottom: -14px;
+  border: 7px solid transparent;
+  border-top-color: #fff;
+}
